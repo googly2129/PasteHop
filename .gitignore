@@ -1,0 +1,11 @@
+node_modules/
+dist/
+target/
+desktop/src-tauri/gen/
+.gradle/
+.kotlin/
+build/
+local.properties
+keystore.properties
+*.jks
+release/

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PasteHop</string>
+    <string name="channel">Connection to your PC</string>
+
+    <string name="welcome">Copy on your PC, paste right here</string>
+    <string name="welcome_detail">Install PasteHop on your PC and open it. Then scan the code it shows.</string>
+    <string name="scan">Scan code</string>
+    <string name="scan_prompt">Point at the code on your PC</string>
+    <string name="pairing">Pairing…</string>
+
+    <string name="connected">Connected to %1$s</string>
+    <string name="connected_detail">Copy text on your PC and send it. It will be ready to paste on this phone.</string>
+    <string name="looking">Looking for %1$s</string>
+    <string name="looking_detail">Check that your PC is on, PasteHop is running, and this phone is on the Wi-Fi from the same router.</string>
+    <string name="ready">Ready to paste, received %1$s</string>
+
+    <string name="slip_empty">Text you send will show up here.</string>
+    <string name="slip_hint">Tap to copy again</string>
+    <string name="copied">Copied</string>
+
+    <string name="battery">Keep running in the background</string>
+    <string name="unpair">Unpair</string>
+
+    <string name="not_our_code">That is not a PasteHop code. Scan the one in the PasteHop window on your PC.</string>
+    <string name="code_expired">That code has already been used or has run out. Scan the new one on your PC.</string>
+    <string name="cannot_reach">Your PC did not answer. Connect this phone to the Wi-Fi from the same router. If the PasteHop window on your PC offers to allow phones, click it.</string>
+</resources>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>PasteHop</title>
+    <link rel="stylesheet" href="/src/panel.css" />
+    <script type="module" src="/src/panel.ts"></script>
+  </head>
+  <body>
+    <main>
+      <section id="blocked" role="status" hidden>
+        <p id="blocked-text">Windows is stopping phones from reaching this PC.</p>
+        <button id="allow" type="button">Allow phones on my network</button>
+      </section>
+
+      <section id="pairing" hidden>
+        <h1>Pair your phone</h1>
+        <p>Open PasteHop on your phone, tap <b>Scan code</b> and point it here.</p>
+        <div id="qr" role="img" aria-label="Pairing code"></div>
+        <p id="same-wifi" class="note">
+          Both need to be on the same router. The PC can use a cable.
+        </p>
+        <button id="cancel" type="button" class="quiet" hidden>Back</button>
+      </section>
+
+      <section id="phones" hidden>
+        <h1>Your phones</h1>
+        <ul id="list"></ul>
+        <button id="add" type="button" class="main">Pair another phone</button>
+      </section>
+
+      <section id="settings" hidden>
+        <div class="row">
+          <span id="hotkey-name">Send shortcut</span>
+          <button id="hotkey" type="button" class="keys" aria-describedby="hotkey-note"></button>
+        </div>
+        <p id="hotkey-note" class="note" role="status" hidden></p>
+        <label class="row">
+          <span>Show the floating button</span>
+          <input id="show-widget" type="checkbox" role="switch" />
+        </label>
+        <label class="row">
+          <span>Start with the computer</span>
+          <input id="autostart" type="checkbox" role="switch" />
+        </label>
+      </section>
+    </main>
+  </body>
+</html>

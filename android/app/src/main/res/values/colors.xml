@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="blue">#3D43B8</color>
+    <color name="blue_deep">#23265F</color>
+    <color name="blue_soft">#DCDEFA</color>
+    <color name="slip">#FFD454</color>
+    <color name="slip_fold">#E0A91F</color>
+    <color name="scan_mask">#B323265F</color>
+</resources>

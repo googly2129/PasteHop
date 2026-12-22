@@ -1,0 +1,105 @@
+@import "./tokens.css";
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  background: transparent;
+  user-select: none;
+}
+
+body {
+  display: grid;
+  place-items: center;
+}
+
+#pill {
+  position: relative;
+  width: 196px;
+  height: 48px;
+  padding: 0 16px 0 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow: hidden;
+  border: 1.5px solid rgb(255 255 255 / 0.28);
+  border-radius: 24px;
+  background: var(--blue);
+  box-shadow: 0 2px 6px rgb(15 16 50 / 0.35);
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+  transition: background-color 0.4s ease;
+}
+
+#pill[data-link="away"],
+#pill[data-link="none"] {
+  background: var(--blue-asleep);
+}
+
+#pill:hover {
+  border-color: rgb(255 255 255 / 0.6);
+}
+
+#pill:active {
+  border-color: #fff;
+}
+
+#slip {
+  flex: none;
+  width: 20px;
+  height: 24px;
+  z-index: 1;
+}
+
+.paper {
+  fill: var(--slip);
+}
+
+.fold {
+  fill: var(--slip-fold);
+}
+
+.line {
+  fill: none;
+  stroke: var(--blue-deep);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+#label {
+  flex: 1;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  white-space: nowrap;
+  text-align: center;
+}
+
+#phone {
+  flex: none;
+  width: 19px;
+  height: 30px;
+  transform-origin: 50% 100%;
+}
+
+#phone .body {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2.5;
+}
+
+#screen {
+  fill: var(--slip);
+  opacity: 0;
+}
+
+#tick {
+  fill: none;
+  stroke: var(--blue-deep);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 12;
+  stroke-dashoffset: 12;
+}

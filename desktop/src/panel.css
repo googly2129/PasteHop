@@ -1,0 +1,224 @@
+@import "./tokens.css";
+
+:root {
+  color-scheme: light dark;
+  --page: #ffffff;
+  --text: var(--blue-deep);
+  --soft: #5d608a;
+  --line: #dcdef2;
+  --button: var(--blue);
+  --off: #a9acc9;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #1c1f4a;
+    --text: #f3f4ff;
+    --soft: #b4b8e0;
+    --line: #373b78;
+    --button: #6168e6;
+    --off: #575c96;
+  }
+}
+
+body {
+  background: var(--page);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+  user-select: none;
+}
+
+main {
+  min-height: 100vh;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+p b {
+  white-space: nowrap;
+}
+
+h1 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.note {
+  color: var(--soft);
+  font-size: 13px;
+}
+
+#blocked {
+  padding: 14px 16px 16px;
+  gap: 10px;
+  border-radius: 14px;
+  background: var(--slip);
+  color: var(--blue-deep);
+}
+
+#allow {
+  background: var(--blue-deep);
+  color: #fff;
+}
+
+/* The code sits on a yellow slip: it is the first thing that crosses over. */
+#qr {
+  align-self: center;
+  width: 252px;
+  height: 252px;
+  padding: 17px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 0 0 10px var(--slip);
+  margin: 14px 0;
+}
+
+#qr svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+#settings {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  align-items: stretch;
+}
+
+.row {
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+button {
+  font: inherit;
+  font-weight: 600;
+  color: inherit;
+  border: 0;
+  border-radius: 10px;
+  padding: 8px 14px;
+  background: none;
+  cursor: pointer;
+}
+
+button.main {
+  background: var(--button);
+  color: #fff;
+}
+
+button.quiet {
+  padding-inline: 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+button.keys {
+  padding: 5px 10px;
+  border: 1.5px solid var(--line);
+  border-radius: 8px;
+}
+
+button.keys:hover,
+button.keys.listening {
+  border-color: var(--button);
+}
+
+:focus-visible {
+  outline: 2.5px solid var(--button);
+  outline-offset: 2px;
+}
+
+#list {
+  width: 100%;
+  padding: 0;
+  list-style: none;
+}
+
+#list li {
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#list .who {
+  flex: 1;
+  min-width: 0;
+}
+
+#list b {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#list small {
+  font-size: 13px;
+  color: var(--soft);
+}
+
+/* A little phone whose screen lights up while it is connected. */
+#list i {
+  flex: none;
+  width: 18px;
+  height: 30px;
+  border: 2.5px solid var(--off);
+  border-radius: 5px;
+}
+
+#list li.on i {
+  border-color: var(--button);
+  background: var(--slip);
+  box-shadow: inset 0 0 0 1.5px var(--page);
+}
+
+input[role="switch"] {
+  appearance: none;
+  flex: none;
+  width: 40px;
+  height: 24px;
+  border-radius: 12px;
+  background: var(--off);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+input[role="switch"]::before {
+  content: "";
+  display: block;
+  width: 18px;
+  height: 18px;
+  margin: 3px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.2s ease;
+}
+
+input[role="switch"]:checked {
+  background: var(--button);
+}
+
+input[role="switch"]:checked::before {
+  transform: translateX(16px);
+}

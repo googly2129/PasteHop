@@ -1,0 +1,16 @@
+@import "@fontsource-variable/onest";
+
+/* Two colours with one job each: blue is the devices, yellow is your text. */
+:root {
+  --blue: #3d43b8;
+  --blue-deep: #23265f;
+  --blue-asleep: #5c6080;
+  --slip: #ffd454;
+  --slip-fold: #e0a91f;
+  font-family: "Onest Variable", "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
